@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Importer"
+  short_description: "Prepare and import local folders into NotebookLM"
+  default_prompt: "Use $notebooklm-importer to create a NotebookLM knowledge base from a local folder."
